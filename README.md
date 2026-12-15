@@ -5,7 +5,7 @@ Mobile Application Developer specializing in **Flutter (Dart)** and cross-platfo
 - **Experience:** Former Mobile Developer Intern at Botnoi Consulting (worked on **Botnoi Voice** and **AI Friendhub** with Flutter, Riverpod, Supabase, and JWT authentication) and Web Developer Intern at Go Digit.
 - **Featured Project:** **Thai Cow Passport** — a Flutter mobile app with AI cattle face recognition and PostgreSQL database design.
 - **Portfolio:** [pakintorn-portfolio.vercel.app](https://pakintorn-portfolio.vercel.app/)
-- **Contact:** pakintorn.tub@gmail.com | [LinkedIn](ใส่ลิงก์-LinkedIn-ของคุณ)
+- **Contact:** pakintorn.tub@gmail.com | [LinkedIn](https://www.linkedin.com/in/pakintorn-tubtimthong-84a0302b8/)
 
 ---
 
